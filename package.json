@@ -1,0 +1,29 @@
+{
+  "name": "mailsentry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MailSentry — a modern, local-first email verification tool (syntax, DNS/MX, SMTP, disposable & role-based detection).",
+  "author": "MailSentry",
+  "license": "MIT",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,magenta\" \"npm:dev:server\" \"npm:dev:client\"",
+    "start": "npm run dev",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "vercel-build": "npm run build --prefix client"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

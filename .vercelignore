@@ -1,0 +1,9 @@
+# Never upload local dependencies or build output — Vercel installs/builds fresh.
+node_modules
+*/node_modules
+client/dist
+dist
+
+# Local secrets (env vars are configured in the Vercel dashboard instead).
+.env
+*/.env

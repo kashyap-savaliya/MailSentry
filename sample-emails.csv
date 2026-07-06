@@ -1,0 +1,9 @@
+email,name
+support@google.com,Google Support
+info@github.com,GitHub Info
+someone@gmail.com,Gmail User
+test.user@microsoft.com,MS User
+fake-mailbox-12345@gmail.com,Likely Invalid
+hello@mailinator.com,Disposable Example
+not-an-email,Broken Row
+admin@nonexistentdomain-xyz-9999.com,Bad Domain

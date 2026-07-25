@@ -2,7 +2,7 @@
   "name": "mailsentry",
   "version": "1.0.0",
   "private": true,
-  "description": "MailSentry — a modern, local-first email verification tool (syntax, DNS/MX, SMTP, disposable & role-based detection).",
+  "description": "MailSentry - a modern, local-first email verification tool (syntax, DNS/MX, SMTP, disposable & role-based detection).",
   "author": "MailSentry",
   "license": "MIT",
   "scripts": {

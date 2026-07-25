@@ -12,8 +12,9 @@
 import "dotenv/config";
 
 export const config = {
-  // HTTP server port.
-  port: Number(process.env.PORT) || 4000,
+  // HTTP server port. 4300 rather than the more common 4000, which clashes with
+  // the Firebase emulator UI and similar dev tools.
+  port: Number(process.env.PORT) || 4300,
 
   // The MAIL FROM address used during the SMTP probe. We never actually send an
   // email, but a well-formed, real-looking sender reduces the chance of being

@@ -137,7 +137,7 @@ This installs the root, backend, and frontend dependencies.
 npm run dev
 ```
 
-This starts the **backend** (http://localhost:4000) and the **frontend**
+This starts the **backend** (http://localhost:4300) and the **frontend**
 (http://localhost:5173) together, and opens the app in your browser.
 
 That's it — enter an email and click **Verify Email**.
@@ -150,7 +150,7 @@ If you prefer two terminals:
 
 ```bash
 # Terminal 1 — backend API
-npm run dev:server        # -> http://localhost:4000
+npm run dev:server        # -> http://localhost:4300
 
 # Terminal 2 — frontend
 npm run dev:client        # -> http://localhost:5173
@@ -170,7 +170,7 @@ npm run preview --prefix client
 ```
         ┌──────────────┐   POST /api/verify   ┌────────────────────────────┐
  UI ───▶│  React app   │ ───────────────────▶ │  Express API               │
-        │ (Vite :5173) │ ◀─────────────────── │  (:4000)                   │
+        │ (Vite :5173) │ ◀─────────────────── │  (:4300)                   │
         └──────────────┘     JSON report       └──────────────┬─────────────┘
                                                                │
                     1. Syntax  ─────────────────────────────── │ (local)

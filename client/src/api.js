@@ -1,7 +1,7 @@
 /**
  * Thin API client for the MailSentry backend.
  *
- * All requests go through Vite's dev proxy (`/api` -> http://localhost:4000),
+ * All requests go through Vite's dev proxy (`/api` -> http://localhost:4300),
  * so there is no backend URL hard-coded here. Each function throws a friendly
  * Error on failure so the UI can render a clear message.
  */

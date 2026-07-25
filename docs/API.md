@@ -1,6 +1,6 @@
 # MailSentry API
 
-The backend is a small Express server (default `http://localhost:4000`). All
+The backend is a small Express server (default `http://localhost:4300`). All
 endpoints accept and return JSON.
 
 ## `GET /api/health`
@@ -92,7 +92,7 @@ processed with bounded concurrency.
 
 | Variable                        | Default                  | Description                         |
 | ------------------------------- | ------------------------ | ----------------------------------- |
-| `PORT`                          | `4000`                   | Backend HTTP port.                  |
+| `PORT`                          | `4300`                   | Backend HTTP port.                  |
 | `MAILSENTRY_FROM`               | `verify@mailsentry.local`| MAIL FROM address for the SMTP probe. |
 | `MAILSENTRY_HELO`               | `mailsentry.local`       | HELO/EHLO hostname.                 |
 | `MAILSENTRY_SMTP_TIMEOUT`       | `8000`                   | SMTP timeout (ms).                  |
@@ -103,7 +103,7 @@ processed with bounded concurrency.
 ## Example (curl)
 
 ```bash
-curl -X POST http://localhost:4000/api/verify \
+curl -X POST http://localhost:4300/api/verify \
   -H "Content-Type: application/json" \
   -d '{"email":"support@google.com"}'
 ```

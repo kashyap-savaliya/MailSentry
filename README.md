@@ -227,6 +227,10 @@ Quick version:
    Vercel blocks port 25, so the HTTPS provider is required in production).
 3. Deploy. Done.
 
+## 👤 Author
+
+A tool by **Kashyap Savaliya** — <https://www.kashyapsavaliya.com/>
+
 ## 📜 License
 
 MIT — do whatever you like. See badge above.

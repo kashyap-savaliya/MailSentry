@@ -938,6 +938,25 @@ td.email {
   font-size: 0.82rem;
 }
 
+.footer__link {
+  color: var(--brand-ink);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.footer__link:hover {
+  color: var(--brand-2);
+  border-bottom-color: currentColor;
+}
+
+.footer__link:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+  border-radius: 4px;
+}
+
 /* ---- Responsive ----------------------------------------------------------- */
 
 @media (max-width: 640px) {

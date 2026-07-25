@@ -174,6 +174,19 @@ export default function App() {
         </motion.div>
       </AnimatePresence>
 
+      {/* Footer */}
+      <footer className="footer">
+        A tool by{" "}
+        <a
+          className="footer__link"
+          href="https://www.kashyapsavaliya.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Kashyap Savaliya
+        </a>
+      </footer>
+
       {/* Toast */}
       <AnimatePresence>
         {toast && (
